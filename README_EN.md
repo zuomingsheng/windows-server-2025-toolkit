@@ -25,7 +25,7 @@ Run PowerShell **as Administrator**:
 
 ```powershell
 Set-ExecutionPolicy -Scope Process Bypass -Force
-irm https://raw.githubusercontent.com/<your-username>/windows-server-2025-toolkit/main/scripts/Initialize-Server.ps1 -OutFile Initialize-Server.ps1
+irm https://raw.githubusercontent.com/zuomingsheng/windows-server-2025-toolkit/main/scripts/Initialize-Server.ps1 -OutFile Initialize-Server.ps1
 .\Initialize-Server.ps1 -RdpPort 33890 -TimeZone "UTC"
 ```
 

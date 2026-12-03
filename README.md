@@ -35,7 +35,7 @@ Windows Server 2025 **镜像下载 + 安装教程 + 一键初始化脚本**。�
 
 ```powershell
 Set-ExecutionPolicy -Scope Process Bypass -Force
-irm https://raw.githubusercontent.com/<你的用户名>/windows-server-2025-toolkit/main/scripts/Initialize-Server.ps1 -OutFile Initialize-Server.ps1
+irm https://raw.githubusercontent.com/zuomingsheng/windows-server-2025-toolkit/main/scripts/Initialize-Server.ps1 -OutFile Initialize-Server.ps1
 .\Initialize-Server.ps1 -RdpPort 33890
 ```
 
